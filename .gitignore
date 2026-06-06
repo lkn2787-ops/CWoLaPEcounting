@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.env
+.venv/
+
+# Model weights & checkpoints
+*.weights.h5
+*.h5
+*.keras
+checkpoints/
+epoch_weights/
+
+# Data files
+*.npy
+*.txt
+*.csv
+*.log
+data/
+
+# Generated outputs
+output/
+*.png
+*.pdf
+*.jpg
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Exceptions — these text files should be tracked
+!requirements.txt
+
+# Jupyter
+.ipynb_checkpoints/
